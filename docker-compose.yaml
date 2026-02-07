@@ -1,0 +1,17 @@
+services:
+  vault:
+    image: hashicorp/vault
+    container_name: vault
+    ports:
+      - "8200:8200"
+      - "8201:8201"
+    volumes:
+      - ./config:/vault/config
+      - ./data:/vault/data
+      - ./tls:/vault/tls
+      - ./logs:/vault/logs
+    environment:
+      VAULT_ADDR: https://0.0.0.0:8200
+    cap_add:
+      - IPC_LOCK
+    command: vault server -config=/vault/config/vault.hcl
