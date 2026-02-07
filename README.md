@@ -1,6 +1,3 @@
-Here is the complete guide in Markdown format. You can save this as `README.md` for your project documentation.
-
----
 
 # HashiCorp Vault Local Setup Guide
 
